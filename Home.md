@@ -5,7 +5,7 @@ Scrum Daily 1
 - Temas tratados: 
        - Definición de roles: Scrum master: Aquino. Marialis
                               Equipo de desarrollo: Almirón, Camila
-                                                    Avila, Fabricio
+                                                    Avila, Fabrizio
                                                     Huallpa, Carlos
                                                     Gonzalez, Ezequiel
        - Elección del Proyecto: Club Deportivo
