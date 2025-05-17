@@ -16,3 +16,7 @@ Asimismo se realizó la estimación de esfuerzo y complejidad de cada tarea, usa
 
 Impedimentos: la falta de coincidencia en los horarios entre los integrantes,  lo que dificultó las reuniones sincrónica, por ellos se remarcó la importancia de una buena comunicación entre los integrantes mediante Discord para asegurar el cumplimiento los objetivos del sprint. 
 
+05/08 - Finalización de la Sprint Planning 
+
+Se terminó de definir con el equipo completo los milestones, y se reasignaron los issues procurando el paralelismo en las tareas a realizar. Se acordaron también los criterios para considerar como DONE, como cumplir la validación W3C, buenas prácticas y diseño responsive.
+
