@@ -14,7 +14,7 @@
    
 
 **Scrum Daily 2** 
--Fecha: 12/05
+- Fecha: 12/05
 
 - Asistentes: Todos los integrantes del equipo.
 
