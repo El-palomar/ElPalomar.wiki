@@ -1,6 +1,6 @@
 En esta página vamos a documentar todas las ceremonias que ocurran durante el sprint 1.
 
-## Sprint 1 - Planning
+## **Sprint 1 - Planning**
 
 - Registro y Novedades del Equipo
 
@@ -23,7 +23,7 @@ Se terminó de definir con el equipo completo los milestones, y se reasignaron l
 Se acordaron también los criterios para considerar como DONE, como cumplir la validación W3C, buenas prácticas y diseño responsive.
 
 
-## Sprint 1 - Dailys
+## **Sprint 1 - Dailys**
 
 Fecha: 10/04/2025
 
@@ -49,7 +49,7 @@ Fecha: 17/05/2025
 - Impedimentos: ninguno por el momento. Se mencionó que el nuevo miembro del equipo no logró involucrarse activamente debido a la etapa avanzada del desarrollo.
 
 
-## Sprint 1 - Retrospective
+## **Sprint 1 - Retrospective**
 
 🔗 [Ver mural de la Retrospective Sprint 1](https://app.mural.co/t/elpalomar0971/m/elpalomar0971/1747793252654/9e0911a9fbd820e4892ddcd1cfac600b3e12a737)
 
