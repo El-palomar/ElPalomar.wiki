@@ -10,7 +10,9 @@ Carlos Huallpa, Marialis Aquino, Ezequiel Gonzalez, Fabrizio Avila y Ana Camila 
 Este repositorio es parte de nuestro proceso de formación y refleja nuestro compromiso con el trabajo colaborativo y las buenas prácticas de programación.
 
 📌 Institución: Instituto Superior Politécnico Córdoba – ISPC
+
 📚 Carrera: Tecnicatura en Desarrollo de Software
+
 🤝 Equipo: El Palomar
 
 
