@@ -1,7 +1,7 @@
 # Definition of Done: 
 
 De común acuerdo con el equipo se deja asentado los criterios mínimos que se necesitan para que una tarea sea considerada terminada, lo que permite asegurar la calidad del trabajo y alinear expectativas dentro del grupo.
-La tarea fue completada según lo especificado en el Issue correspondiente.
+La tarea fue completada según lo especificado en el Issue correspondiente. Ademas debe:
 
 * La funcionalidad es completamente responsive (adaptable a distintos tamaños de pantalla).
 * El código HTML/CSS fue validado con W3C Validator, sin errores críticos.
