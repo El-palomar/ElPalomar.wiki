@@ -23,7 +23,7 @@ Se terminó de definir con el equipo completo los milestones, y se reasignaron l
 Se acordaron también los criterios para considerar como DONE, como cumplir la validación W3C, buenas prácticas y diseño responsive.
 
 
-### Sprint 1 - Dailys
+## Sprint 1 - Dailys
 
 - Fecha: 10/04/2025
 
