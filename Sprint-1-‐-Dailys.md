@@ -1,19 +1,20 @@
-**Scrum Daily 1**
+### **Scrum Daily 1**
 - Fecha: 10/04/2025
 
 - Temas tratados: 
-       - Definición de roles: Scrum master: Aquino. Marialis
-                              Equipo de desarrollo: Almirón, Camila
-                                                    Avila, Fabrizio
-                                                    Huallpa, Carlos
-                                                    Gonzalez, Ezequiel
-       - Elección del Proyecto: Club Deportivo
-       - Organización general del equipo y herramientas a utilizar.
+
+- Definición de roles: Scrum master: Aquino Marialis.
+
+- Equipo de desarrollo: Almirón Camila, Avila Fabrizio, Huallpa Carlos, Gonzalez Ezequiel.
+
+- Elección del Proyecto: Club Deportivo
+
+- Organización general del equipo y herramientas a utilizar.
 
 - Impedimentos: ninguno por el momento.
    
 
-**Scrum Daily 2** 
+### **Scrum Daily 2** 
 - Fecha: 12/05
 
 - Asistentes: Todos los integrantes del equipo.
@@ -23,7 +24,7 @@
 - Impedimentos: ninguno por el momento. Se destacó una buena coordinación en la comunicación del equipo.
 
 
-**Scrum Daily 3**
+### **Scrum Daily 3**
 - Fecha: 17/05
 
 - Asistentes: Todos los integrantes del equipo.
