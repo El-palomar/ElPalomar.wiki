@@ -1,0 +1,1 @@
+En esta página vamos a documentar todas las ceremonias que ocurran durante el sprint 1.
