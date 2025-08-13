@@ -8,7 +8,7 @@ Una tarea se considera completada cuando:
 
 - El código HTML/CSS fue validado con W3C Validator, sin errores críticos.
 
-- Se respetó la semántica de HTML5, utilizando correctamente etiquetas como <header>, <main>, <nav>, <footer>, entre otras.
+- - Se respetó la **semántica de HTML5**, utilizando correctamente etiquetas como `<header>`, `<main>`, `<nav>`, `<footer>`, entre otras.
 
 - El diseño respeta la paleta de colores y la estética definida por el equipo.
 
