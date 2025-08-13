@@ -28,7 +28,9 @@ En develop, el equipo validaba la integración antes de fusionar a main (versió
 
 
 🆕 Cambios a partir del Sprint 3 – Rama de Publicación (release)
+
 Con el aumento de la complejidad del proyecto a partir del Sprint 3, incorporamos una nueva rama: release.
+
 
 Las rama **release** la utilizamos para preparar y finalizar una nueva versión del software que está lista para ser lanzada.
 
