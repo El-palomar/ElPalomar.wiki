@@ -9,6 +9,7 @@ Todo el equipo asistió a la ceremonia.
 ## **Sprint 3 - Dailys**
 
 Fecha 12/08/2025
+
 Durante esta ceremonia definimos las tareas que se desarrollarán a lo largo del Sprint 3.
 El equipo revisó los objetivos para esta etapa y organizó el tablero Kanban, incorporando las nuevas tareas que deberán completarse durante el sprint.
 
