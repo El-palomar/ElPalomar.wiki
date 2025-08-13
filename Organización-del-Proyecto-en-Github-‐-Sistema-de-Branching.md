@@ -20,11 +20,15 @@ Cada integrante trabajó en una rama con su nombre para desarrollar sus tareas o
 Este método permitió aislar los cambios de cada desarrollador y evitar conflictos antes de integrarlos a develop.
 
 🚀 Flujo de trabajo hasta el Sprint 2
+
 Cada integrante desarrollaba sus tareas en su rama personal.
+
 
 Se realizaban pruebas locales y, una vez finalizadas, se integraban los cambios a la rama develop.
 
+
 En develop, el equipo validaba la integración antes de fusionar a main (versión estable).
+
 
 
 🆕 Cambios a partir del Sprint 3 – Rama de Publicación (release)
