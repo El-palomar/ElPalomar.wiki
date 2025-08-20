@@ -16,3 +16,7 @@ El equipo revisó los objetivos para esta etapa y organizó el tablero Kanban, i
 Uno de los puntos centrales de la reunión fue la incorporación de **Angular** al proyecto. Actualmente, solo uno de nuestros compañeros posee experiencia previa en esta tecnología, por lo que su conocimiento será un apoyo fundamental para el resto del equipo.
 
 Discutimos cómo implementar Angular dentro de las nuevas tareas, buscando una estructura de trabajo que permita a todos familiarizarse con la herramienta mientras avanzamos en el desarrollo. También establecimos prioridades y asignaciones claras para asegurar una mejor coordinación y mantener un ritmo de trabajo constante.
+
+Fecha 18/8
+
+Durante la ceremonia terminamos de definir los componentes que vamos a utilizar y despejamos consultas que teniamos acerca de Angular. Todos los integrantes del grupo estuvieron presentes.
