@@ -19,4 +19,9 @@ Discutimos cómo implementar Angular dentro de las nuevas tareas, buscando una e
 
 Fecha 18/8
 
+
 Durante la ceremonia terminamos de definir los componentes que vamos a utilizar y despejamos consultas que teniamos acerca de Angular. Todos los integrantes del grupo estuvieron presentes.
+
+Fecha 23/8 
+
+Reunión para revisión de la aplicación, discutimos lo que hacia falta terminar, modificar y dejamos todo listo para una próxima reunion dnde se va a hacer la revisión completa.
