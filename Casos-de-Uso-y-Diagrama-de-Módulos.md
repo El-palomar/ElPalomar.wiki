@@ -7,4 +7,4 @@
 
 
 ## Diagrama de módulos
-https://docs.google.com/document/d/11i98rCS2bB3JAkodJ9qskO5I2kirIGFw/edit?usp=sharing&ouid=117950690779090984031&rtpof=true&sd=true
+[Diagrama de módulos](https://docs.google.com/document/d/11i98rCS2bB3JAkodJ9qskO5I2kirIGFw/edit?usp=sharing&ouid=117950690779090984031&rtpof=true&sd=true)
