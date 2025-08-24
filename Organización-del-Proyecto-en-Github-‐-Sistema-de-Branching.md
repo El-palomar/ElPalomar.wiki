@@ -1,7 +1,7 @@
 ## 🌿 Organización del Proyecto en GitHub (Sistema de Branching) 🌿
 Para mantener una buena organización en el desarrollo del proyecto, implementamos un sistema de branching basado en cuatro niveles / ramas principales:
 
-🔹 main: contiene la versión final y estable del proyecto (produccion)
+🔹 main: contiene la versión final y estable del proyecto (producción).
 
 🔸 release: rama de preparación para lanzamientos, donde se realizan las pruebas finales y ajustes antes de integrar a main.
 
