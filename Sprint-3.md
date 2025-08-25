@@ -36,4 +36,4 @@ Durante la reunión revisamos la aplicación y todos los documentos necesarios d
 
 
 ## Review 
-[Review Sprint 3](https://www.canva.com/design/DAGxHUzgRQg/d04Fec3LAEo5KXV9IivulA/edit?)utm_content=DAGxHUzgRQg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+[Review Sprint 3](https://www.canva.com/design/DAGxHUzgRQg/d04Fec3LAEo5KXV9IivulA/edit?utm_content=DAGxHUzgRQg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
