@@ -25,3 +25,11 @@ Durante la ceremonia terminamos de definir los componentes que vamos a utilizar 
 Fecha 23/8 
 
 Reunión para revisión de la aplicación, discutimos lo que hacia falta terminar, modificar y dejamos todo listo para una próxima reunion dnde se va a hacer la revisión completa.
+
+Fecha 24/8 
+Durante la reunión revisamos la aplicación y todos los documentos necesarios de entrega, dejando todo listo. 
+
+
+
+## Retrospective 
+[Retrospective Sprint 3](https://www.canva.com/design/DAGw5y7Solc/YVh1paiENhmZ3L0TnnL3Iw/edit?utm_content=DAGw5y7Solc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
