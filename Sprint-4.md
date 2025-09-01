@@ -9,7 +9,7 @@ Durante esta ceremonia, el equipo definió el Goal del Sprint 4, enfocado en con
 
 El siguiente paso es avanzar con:
 
-Implementación de servicios que consuman APIs de prueba para obtener datos dinámicos en las vistas (evitando datos hardcodeados).
+Implementación de servicios que consuman APIs de prueba para obtener datos dinámicos en las vistas.
 
 Diseño de Base de Datos en sus tres niveles: Conceptual, Lógico y Físico.
 
@@ -32,9 +32,6 @@ El foco actual se encuentra en:
 Integrar servicios y consumo de APIs de prueba.
 
 Avanzar con el diseño y documentación de la base de datos, para luego generar el script definitivo.
-
-Se revisó el tablero Kanban para ajustar tareas, detectar posibles bloqueos y mantener la coordinación del equipo. Todos los miembros estuvieron presentes y se comprometieron a seguir el ritmo establecido para cumplir con los objetivos del sprint.
-
 
 
 ## Retrospective 
