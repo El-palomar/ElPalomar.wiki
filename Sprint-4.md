@@ -25,13 +25,39 @@ Todos los integrantes participaron activamente en la ceremonia.
 
 Fecha: 28/08/2025
 
-En esta reunión, el equipo revisó el avance logrado tras el cierre del Sprint anterior. Ya contamos con la SPA y todas sus vistas principales finalizadas.
+En esta reunión, el equipo revisó el avance del Sprint anterior. La SPA y todas sus vistas principales ya están finalizadas.
+El foco actual está en integrar los servicios de prueba y avanzar en el diseño de la base de datos.
 
-El foco actual se encuentra en:
 
-Integrar servicios y consumo de APIs de prueba.
+Fecha: 29/08/2025
 
-Avanzar con el diseño y documentación de la base de datos, para luego generar el script definitivo.
+Se discutió la creación de servicios en Angular para centralizar el consumo de APIs. Cada módulo tendrá su propio servicio para mantener la estructura modular.
+Se avanzó en la implementación de métodos GET para usuarios, deportes y horarios, y en pruebas de conexión con la API de prueba.
+
+
+Fecha: 03/09/2025
+
+Se refactorizó el código y se redefinieron los estilos, separando los globales de los específicos de cada componente para mejorar la mantenibilidad y consistencia visual.
+
+
+Fecha: 10/09/2025
+
+Se definieron Tech Tasks para tareas técnicas fuera de las historias de usuario.
+Dentro de estas tareas se avanzó en la creación de la base de datos con el siguiente script:
+
+Tablas:
+
+deportes (id, nombre).
+
+horarios (id, id_deporte, día y hora, FK a deportes).
+
+usuarios (id, datos personales, tipo de usuario).
+
+registros (id, FK a usuarios y horarios).
+
+Se documentaron relaciones y restricciones de integridad, y se planificaron pruebas de inserción de datos antes de integrar con los servicios Angular.
+
+
 
 
 ## Retrospective 
