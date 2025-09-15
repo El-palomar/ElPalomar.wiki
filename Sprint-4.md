@@ -59,7 +59,8 @@ Se documentaron relaciones y restricciones de integridad, y se planificaron prue
 
 
 Fecha 14/09/2025
-Durante la reunion el equipo se decidio de ultimar detalles, se llevo a cabo la revision de la aplicacion y todo el equipo quedo contento con la finalizacion de la aplicacion. A la vez, se subio el trabajo a la rama release teniendo en cuenta el versionado.
+
+Durante la reunion el equipo se decidio de ultimar detalles, se llevo a cabo la revision de la aplicacion y todo el equipo quedo contento con la finalizacion de la misma. A la vez, se subio el trabajo a la rama release teniendo en cuenta el versionado.
 
 
 
