@@ -21,25 +21,31 @@ Todos los integrantes participaron activamente en la ceremonia.
 ## **Sprint 4 - Dailys**
 
 Fecha: 26/10/2025
+
 Carlos avanzó en la implementación de los endpoints de Django REST Framework, revisando views.py, serializers.py y urls.py. Se realizaron las primeras pruebas de comunicación con el frontend para verificar el correcto funcionamiento de la API.
 
 
 Fecha: 29/10/2025
+
 Marialis trabajó en la corrección de estilos globales y específicos de los componentes, asegurando coherencia visual. Comenzó la migración de las directivas *ngFor y *ngIf a las nuevas directivas @for y @if de Angular 17.
 
 
 Fecha: 1/10/2025
+
 Fabrizio reorganizó la estructura del proyecto, renombrando carpetas y archivos para mejorar la legibilidad del código. Se preparó la gestión de la rama release para las entregas finales.
 
 
 Fecha: 2/10/2025
+
 Ezequiel apoyó el trabajo de integración y pruebas en el módulo de actividades, revisando los componentes del CRUD y asegurando la correcta visualización y carga de datos desde la API de Django.
 
 Fecha: 10/10/2025
+
 El equipo realizó pruebas integrales del flujo frontend-backend. Marialis y Carlos trabajaron en conjunto para corregir problemas de conexión y validar el funcionamiento completo de la integración. Se verificó que todos los endpoints respondieran correctamente.Ana Camila colaboró en el flujo del rol administrador, configurando la navegación y el acceso correcto a los componentes según el tipo de usuario. Se realizaron pruebas visuales y de comportamiento dentro de las rutas protegidas.
 
 
-Fecha: 15/19/2025
+Fecha: 15/10/2025
+
 Durante la reunión el equipo decidió ultimar detalles. Se llevó a cabo la revisión de la aplicación y todo el equipo quedó conforme con la finalización de la integración. A la vez, se subió el trabajo a la rama release teniendo en cuenta el versionado.
 
 
