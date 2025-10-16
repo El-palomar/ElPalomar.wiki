@@ -20,12 +20,12 @@ Todos los integrantes participaron activamente en la ceremonia.
 
 ## **Sprint 4 - Dailys**
 
-Fecha: 26/10/2025
+Fecha: 20/09/2025
 
 Carlos avanzó en la implementación de los endpoints de Django REST Framework, revisando views.py, serializers.py y urls.py. Se realizaron las primeras pruebas de comunicación con el frontend para verificar el correcto funcionamiento de la API.
 
 
-Fecha: 29/10/2025
+Fecha: 29/09/2025
 
 Marialis trabajó en la corrección de estilos globales y específicos de los componentes, asegurando coherencia visual. Comenzó la migración de las directivas *ngFor y *ngIf a las nuevas directivas @for y @if de Angular 17.
 
